@@ -1,0 +1,230 @@
+.app {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.app-header h1 {
+  margin-bottom: 4px;
+  font-size: 1.6rem;
+}
+
+.app-header p {
+  color: #4b5563;
+  margin-top: 0;
+}
+
+.call-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.status-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.call-controls,
+.mic-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-start {
+  background: #10b981;
+  color: white;
+}
+
+.btn-end {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-mic {
+  background: #3b82f6;
+  color: white;
+}
+
+.btn-mic.recording {
+  background: #dc2626;
+}
+
+.mic-hint {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.error-banner {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.transcript-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.transcript-panel h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+}
+
+.transcript-empty {
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.transcript {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.transcript-bubble {
+  padding: 10px 14px;
+  border-radius: 10px;
+  max-width: 85%;
+}
+
+.transcript-bubble.assistant {
+  background: #eff6ff;
+  align-self: flex-start;
+}
+
+.transcript-bubble.user {
+  background: #f0fdf4;
+  align-self: flex-end;
+}
+
+.bubble-label {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #6b7280;
+  margin-bottom: 2px;
+  text-transform: uppercase;
+}
+
+.transcript-bubble p {
+  margin: 0;
+}
+
+.generating-report {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.report-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.report-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.completeness-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.completeness-badge.complete {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.completeness-badge.partial {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.partial-notice {
+  background: #fffbeb;
+  color: #92400e;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.report-card section {
+  margin-bottom: 14px;
+}
+
+.report-card h3 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.report-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 6px;
+}
+
+.report-field-label {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.report-field-value {
+  font-size: 0.95rem;
+}
+
+.disclaimer {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+}
